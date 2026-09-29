@@ -22,20 +22,32 @@
 
 ---
 
-## 🚀 About Me
-
-- 🎓 CS&IT student at **Patuakhali Science and Technology University (PSTU)** — Level 4, Semester 1
-- 🔭 Currently building:
-  - 🧩 **ProblemSolversHub** — a Flutter + Firebase app for sharing competitive-programming solutions (Riverpod, GetIt, go_router)
-  - 🖥️ **EduOS** — a C++ OS simulator with CPU scheduling, memory management, virtual file system & deadlock detection (adding a Qt6 GUI)
-  - 🌌 A **Three.js** solar-system simulation for my Simulation & Modeling coursework
-  - 🛒 A full-stack **E-commerce platform** (PHP, JS, MySQL)
-- 🌱 Currently learning: system design fundamentals, efficient DB handling, scalable app architecture
-- 🧠 Solving CP problems daily in **C++23** — greedy, binary search, graphs, DP, number theory
-- 📄 I automate document generation (project reports, exam prep) with **Python ReportLab** and **Node.js `docx`**
-- ⚽ Off the keyboard: football fan (Vamos Argentina 🇦🇷)
-
----
+## About Me
+ 
+I'm a CS&IT student at **Patuakhali Science and Technology University (PSTU)**, currently in Level 4, Semester 1. I like building things across the stack, from operating-system internals to mobile apps and web platforms, and I solve competitive-programming problems most days.
+ 
+### 🔭 What I'm Building
+ 
+- 🧩 **ProblemSolversHub:** a Flutter + Firebase app where people share competitive-programming solutions. Built with Riverpod, GetIt and go_router.
+- 🖥️ **EduOS:** a C++ OS simulator covering CPU scheduling, memory management, a virtual file system and deadlock detection. I'm adding a Qt6 GUI next.
+- 🎯 **Guessing Number Game:** you pick a range, and the game hides a secret number inside it. The catch is that you only get `floor(log2(r - l))` attempts, so even a perfect binary search comes up one guess short. It started as a C++ console game, and I'm turning it into a web version that runs on localhost.
+- 🌌 **Solar System Simulation:** a 3D simulation in **Three.js** for my Simulation & Modeling coursework.
+- 🛒 **E-commerce Platform:** a full-stack online store using PHP, JavaScript and MySQL.
+### 🌱 What I'm Learning
+ 
+System design fundamentals, efficient database handling, and how to structure apps so they scale.
+ 
+### 🧠 How I Practice
+ 
+I solve competitive-programming problems daily in **C++23**, mostly greedy, binary search, graphs, DP and number theory.
+ 
+### 📄 Little Automations
+ 
+I like automating the boring parts of student life. Project reports and exam prep documents are generated with **Python ReportLab** and **Node.js `docx`**.
+ 
+### ⚽ Off the Keyboard
+ 
+Anime fan. Dragonball, Naruto, One Piece.
 
 ## 🛠️ Tech Stack
 
