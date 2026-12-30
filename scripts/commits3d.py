@@ -48,7 +48,10 @@ def svg(start, today, days, theme):
     }[theme]
     peak = max(days.values(), default=1)
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-label="3D graph of commits">',
-           f'<rect x="1" y="1" width="898" height="498" rx="14" fill="{bg}" stroke="{border}" stroke-width="2"/>']
+           f'<rect x="1" y="1" width="898" height="498" rx="14" fill="{bg}" stroke="{border}" stroke-width="2"/>',
+           "<style>.b{transform-box:fill-box;transform-origin:bottom;animation:rise .8s backwards cubic-bezier(.2,1.4,.4,1),wave 7s infinite}"
+           "@keyframes rise{from{transform:scaleY(0);opacity:0}}@keyframes wave{0%,12%,100%{translate:0 0;filter:none}6%{translate:0 -7px;filter:brightness(1.6)}}"
+           "@media (prefers-reduced-motion:reduce){.b{animation:none}}</style>"]
     cells = [(w, d) for w in range(53) for d in range(7) if start + dt.timedelta(w * 7 + d) <= today]
     for w, d in sorted(cells, key=lambda c: (c[0] + c[1], c[0])):  # back to front
         n = days.get(start + dt.timedelta(w * 7 + d), 0)
@@ -56,9 +59,10 @@ def svg(start, today, days, theme):
         h = max(height(n, peak), 2)
         c = ramp[0 if not n else min(4, 1 + int(3.999 * math.sqrt(n / peak)))]
         top = y - h
-        out.append(f'<path fill="{shade(c, .6)}" d="M{x-12} {top:.1f}L{x} {top+5.2:.1f}V{y+5.2:.1f}L{x-12} {y:.1f}Z"/>'
+        out.append(f'<g class="b" style="animation-delay:{(w + d) * .025:.2f}s,{2.5 + w * .07:.2f}s">'
+                   f'<path fill="{shade(c, .6)}" d="M{x-12} {top:.1f}L{x} {top+5.2:.1f}V{y+5.2:.1f}L{x-12} {y:.1f}Z"/>'
                    f'<path fill="{shade(c, .8)}" d="M{x} {top+5.2:.1f}L{x+12} {top:.1f}V{y:.1f}L{x} {y+5.2:.1f}Z"/>'
-                   f'<path fill="{c}" d="M{x} {top-5.2:.1f}L{x+12} {top:.1f}L{x} {top+5.2:.1f}L{x-12} {top:.1f}Z"/>')
+                   f'<path fill="{c}" d="M{x} {top-5.2:.1f}L{x+12} {top:.1f}L{x} {top+5.2:.1f}L{x-12} {top:.1f}Z"/></g>')
     total, active = sum(days.values()), len(days)
     font = 'font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"'
     out.append(f'<g {font}><text x="860" y="60" text-anchor="end" font-size="44" font-weight="700" fill="{fg}">{total:,}</text>'
