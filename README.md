@@ -22,12 +22,23 @@ I'm a CS&IT student at **Patuakhali Science and Technology University**. I build
 - [**E-commerce Store**](https://github.com/SadmanHafizShuvo21/4_sem_web): Accounts, cart, checkout and admin dashboard. <sub>PHP, MySQL</sub>
 - **Solar System Simulation**: 3D coursework for Simulation & Modeling. <sub>Three.js</sub>
 
-## Competitive programming
+## Achievements
 
-- **Focus:** greedy, binary search, graphs, DP, number theory
-- **PSTU IT Carnival 2026, South Zone:** 3 problems solved, 19th of 42 teams
-- **Contests:** have served as Contest Coordinator and Problem Setter at university level
-- **LeetCode:** completed the May 2026 Daily Challenge · [solutions repo](https://github.com/SadmanHafizShuvo21/leetCodeSolve)
+- 🏆 **19th of 42 teams**, PSTU IT Carnival 2026 South Zone Programming Contest (3 problems solved)
+- 🧩 **Contest Coordinator and Problem Setter** for university programming contests
+- 📅 **LeetCode May 2026 Daily Challenge**, completed
+- 📚 **200+ LeetCode solutions** published in [leetCodeSolve](https://github.com/SadmanHafizShuvo21/leetCodeSolve)
+
+**Focus areas:** greedy, binary search, graphs, DP, number theory
+
+## My commits in 3D
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/commits-3d-dark.svg">
+  <img src="assets/commits-3d-light.svg" alt="3D graph of my commits over the last year" width="100%">
+</picture>
+
+<p align="center"><a href="assets/commits-3d.stl">Rotate it as a 3D model</a></p>
 
 ## Toolbox
 
