@@ -21839,4 +21839,88 @@ vertex 528 28 80.7
 vertex 528 20 80.7
 endloop
 endfacet
+facet normal 0 0 0
+outer loop
+vertex 520 10 0
+vertex 520 18 0
+vertex 528 18 0
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 520 10 0
+vertex 528 18 0
+vertex 528 10 0
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 520 10 54
+vertex 528 10 54
+vertex 528 18 54
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 520 10 54
+vertex 528 18 54
+vertex 520 18 54
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 520 10 0
+vertex 528 10 0
+vertex 528 10 54
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 520 10 0
+vertex 528 10 54
+vertex 520 10 54
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 520 18 0
+vertex 520 18 54
+vertex 528 18 54
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 520 18 0
+vertex 528 18 54
+vertex 528 18 0
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 520 10 0
+vertex 520 10 54
+vertex 520 18 54
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 520 10 0
+vertex 520 18 54
+vertex 520 18 0
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 528 10 0
+vertex 528 18 0
+vertex 528 18 54
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 528 10 0
+vertex 528 18 54
+vertex 528 10 54
+endloop
+endfacet
 endsolid commits
